@@ -356,15 +356,12 @@ body{padding-bottom:0}.bar span{color:#DCE6F7;font-size:15px}
 
 <section class="sec" style="padding-top:10px"><div class="wrap">
   <div class="head2"><div><div class="kick">Para quem é</div><h2>Veja se o guia <span class="acc">é para você</span></h2></div></div>
-  <div class="who">
+  <div class="who" style="grid-template-columns:1fr;max-width:640px;margin:0 auto">
     <div class="box"><h3>É para você se…</h3><ul>
       <li><svg><use href="#ok"/></svg>Toca de ouvido e quer entender o que faz.</li>
       <li><svg><use href="#ok"/></svg>Estuda teclado ou piano e quer sair das cifras básicas.</li>
       <li><svg><use href="#ok"/></svg>É professor e precisa de um material de consulta visual para as aulas.</li>
       <li><svg><use href="#ok"/></svg>Se prepara para conservatório ou cursos de música.</li></ul></div>
-    <div class="box no"><h3>Não é para você se…</h3><ul>
-      <li><svg><use href="#x"/></svg>Procura curso em vídeo ou áudio dos acordes: este material é um PDF.</li>
-      <li><svg><use href="#x"/></svg>Quer aprender técnica de dedilhado e postura das mãos: o foco é harmonia.</li></ul></div>
   </div>
 </div></section>
 
@@ -418,7 +415,7 @@ body{padding-bottom:0}.bar span{color:#DCE6F7;font-size:15px}
 
 <script>
 /* >>> TROQUE O ENDEREÇO ABAIXO PELO LINK DE CHECKOUT DA SUA PLATAFORMA <<< */
-var CHECKOUT = "COLE_AQUI_O_LINK_DE_COMPRA";
+var CHECKOUT = "https://pay.kiwify.com.br/2CprKSm";
 if (CHECKOUT.indexOf('COLE_') !== 0) {
   document.querySelectorAll('a.buy').forEach(function(a){ a.href = CHECKOUT; });
 }
